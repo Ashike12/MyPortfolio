@@ -13,6 +13,10 @@
   --color-primary-border: #fdba74;
   --color-secondary-border: #fb923c66;
 
+  /* Accent for small labels/markers: >= 7:1 contrast on the page background */
+  --color-accent: #9a3412;
+  --color-on-accent: #ffffff;
+
   --color-gradient-1: #f97316;
   --color-gradient-2: #fb7185;
   --color-gradient-3: #ef4444;
@@ -40,6 +44,10 @@
   /* Borders */
   --color-primary-border: #fdba74;
   --color-secondary-border: #fb923c66;
+
+  /* Accent for small labels/markers: >= 7:1 contrast on the page background */
+  --color-accent: #fdba74;
+  --color-on-accent: #1c1917;
 
   /* Gradients (cool, premium) */
   --color-gradient-1: #22d3ee;

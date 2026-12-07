@@ -18,7 +18,7 @@ const selectedProjects = PROFILE_INFO.ProjectData.filter((project) =>
 const experienceHighlights = PROFILE_INFO.ExperienceList.slice(-4).reverse();
 
 export default function ResumePage() {
-  const { ProfileInfo, Education, SkillData, Tools } = PROFILE_INFO;
+  const { ProfileInfo, Education, SkillCategories, Tools } = PROFILE_INFO;
 
   return (
     <div
@@ -86,6 +86,9 @@ export default function ResumePage() {
                 <p className="mt-4 max-w-4xl text-sm leading-7 text-slate-600 sm:text-base">
                   {ProfileInfo.Intro}
                 </p>
+                <p className="mt-3 max-w-4xl text-sm leading-7 text-slate-600 sm:text-base">
+                  {ProfileInfo.IntroApproach}
+                </p>
               </div>
             </div>
 
@@ -147,14 +150,14 @@ export default function ResumePage() {
 
             <div className="mt-8">
               <SectionLabel title="Technical Stack" light />
-              <div className="mt-4 space-y-2">
-                {SkillData.slice(0, 7).map((skill) => (
+              <div className="mt-4 space-y-3">
+                {SkillCategories.map((category) => (
                   <div
-                    key={skill.id}
-                    className="flex items-center justify-between rounded-2xl border border-slate-700/70 bg-slate-900/70 px-3 py-2 text-sm shadow-inner shadow-black/10"
+                    key={category.id}
+                    className="rounded-2xl border border-slate-700/70 bg-slate-900/70 px-3 py-3 text-sm shadow-inner shadow-black/10"
                   >
-                    <span>{skill.name}</span>
-                    <span className="font-semibold text-sky-300">{skill.value}%</span>
+                    <p className="font-semibold text-sky-300">{category.title}</p>
+                    <p className="mt-1 text-xs leading-5 text-slate-200">{category.items.join(", ")}</p>
                   </div>
                 ))}
               </div>

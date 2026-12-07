@@ -19,4 +19,4 @@ export const RESUME_REFERENCE_LINKS = [
 ] as const;
 
 export const RESUME_TAGLINE =
-  'Senior Software Engineer focused on enterprise web applications, workflow-heavy UIs, and clean full-stack delivery.';
+  'Senior Software Engineer building enterprise applications with .NET, Angular, and React. AI-orchestrated delivery, with human-led testing and root cause analysis.';

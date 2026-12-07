@@ -5,6 +5,7 @@ import Tools from "./components/Tools";
 import Experience from "./components/Experience";
 import Projects from "./components/Projects";
 import Education from "./components/Education";
+import AiEngineering from "./components/AiEngineering";
 
 const sectionClassName =
   "w-full max-w-6xl scroll-mt-28 px-4 sm:px-6 lg:px-0";
@@ -17,6 +18,14 @@ export default function Home(): JSX.Element {
 
       <section id="home" className={sectionClassName}>
         <Profile />
+      </section>
+
+      <section
+        id="ai-engineering"
+        aria-labelledby="ai-engineering-heading"
+        className={sectionClassName}
+      >
+        <AiEngineering />
       </section>
 
       <section id="skills" className={sectionClassName}>

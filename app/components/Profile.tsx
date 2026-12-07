@@ -80,7 +80,7 @@ export default function Profile() {
           className="relative"
         >
           <div className="inline-flex items-center rounded-full border border-[var(--color-primary-border)] bg-white/5 px-4 py-2 text-sm font-medium text-primary backdrop-blur">
-            Open to senior full-stack backend heavy roles
+            {ProfileInfo.AvailabilityBadge}
           </div>
 
           <h1 className="mt-5 max-w-3xl text-2xl font-black leading-tight text-primary sm:text-3xl lg:text-4xl">
@@ -89,6 +89,9 @@ export default function Profile() {
 
           <p className="mt-5 max-w-2xl text-base leading-7 text-primary opacity-80 sm:text-lg">
             {ProfileInfo.Intro}
+          </p>
+          <p className="mt-3 max-w-2xl text-base leading-7 text-primary opacity-80 sm:text-lg">
+            {ProfileInfo.IntroApproach}
           </p>
 
           <div className="mt-6 flex flex-wrap gap-3 text-sm font-medium text-primary">

@@ -78,6 +78,13 @@ h4 {
   animation: arrow-float 1.4s ease-in-out infinite;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .arrow-float,
+  .text-float {
+    animation: none;
+  }
+}
+
 @layer components {
   .portfolio-animated-bg {
     background:
@@ -205,6 +212,19 @@ h4 {
 
 .text-profile {
   color: var(--color-profile-text);
+}
+
+.text-accent {
+  color: var(--color-accent);
+}
+
+.border-accent {
+  border-color: var(--color-accent);
+}
+
+.bg-accent {
+  background-color: var(--color-accent);
+  color: var(--color-on-accent);
 }
 
 .border-primary {

@@ -12,6 +12,7 @@ type NavItemProps = {
 
 const navItems = [
   { href: "#home", label: "Home" },
+  { href: "#ai-engineering", label: "AI Engineering" },
   { href: "#skills", label: "Skills" },
   { href: "#tools", label: "Tools" },
   { href: "#experiences", label: "Experience" },
@@ -32,14 +33,14 @@ export default function Navbar(): JSX.Element {
           Ashikur Rahman Nabir
         </Link>
 
-        <div className="hidden items-center gap-8 md:flex">
-          <nav className="flex items-center gap-6">
+        <div className="hidden items-center gap-8 lg:flex">
+          <nav className="flex items-center gap-5">
             {navItems.map((item) => (
               <NavItem key={item.href} href={item.href} label={item.label} />
             ))}
           </nav>
           <a
-            href="./assets/pdf/ashikur_rahman.pdf"
+            href="./assets/pdf/ashikur_rahman_withPic.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 rounded-full bg-secondary px-4 py-2 text-sm font-semibold text-white transition-transform duration-200 hover:-translate-y-0.5"
@@ -52,7 +53,7 @@ export default function Navbar(): JSX.Element {
         <button
           type="button"
           aria-label="Toggle menu"
-          className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-[var(--color-primary-border)] bg-white/5 text-xl text-primary md:hidden"
+          className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-[var(--color-primary-border)] bg-white/5 text-xl text-primary lg:hidden"
           onClick={() => setOpen((prev) => !prev)}
         >
           {open ? <FiX /> : <FiMenu />}
@@ -60,7 +61,7 @@ export default function Navbar(): JSX.Element {
       </div>
 
       {open && (
-        <div className="border-t border-[var(--color-primary-border)] bg-[var(--color-primary-bg)] md:hidden">
+        <div className="border-t border-[var(--color-primary-border)] bg-[var(--color-primary-bg)] lg:hidden">
           <nav className="mx-auto flex max-w-7xl flex-col gap-3 px-4 py-4 sm:px-6">
             {navItems.map((item) => (
               <NavItem
@@ -71,7 +72,7 @@ export default function Navbar(): JSX.Element {
               />
             ))}
             <a
-              href="./assets/pdf/ashikur_rahman.pdf"
+              href="./assets/pdf/ashikur_rahman_withPic.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 rounded-full bg-secondary px-4 py-3 text-sm font-semibold text-white"

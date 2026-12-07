@@ -11,8 +11,15 @@ type ProjectReference = {
   note?: string;
 };
 
+type ProjectEngineering = {
+  challenge: string;
+  decision: string;
+  methodology: string;
+};
+
 type ProjectWithExtras = ProjectItem & {
   references?: ProjectReference[];
+  engineering?: ProjectEngineering;
 };
 
 function ProjectCard({ project, featured = false }: { project: ProjectWithExtras; featured?: boolean }) {
@@ -82,6 +89,28 @@ function ProjectCard({ project, featured = false }: { project: ProjectWithExtras
                 </a>
               ))}
             </div>
+          </div>
+        ) : null}
+
+        {project.engineering ? (
+          <div className="mt-5 rounded-2xl border border-[var(--color-primary-border)] bg-black/10 p-4 text-sm leading-6">
+            <p className="text-[11px] font-semibold uppercase tracking-[0.3em] text-accent">
+              Engineering notes
+            </p>
+            <dl className="mt-3 space-y-3">
+              {(
+                [
+                  ["Challenge", project.engineering.challenge],
+                  ["Architecture decision", project.engineering.decision],
+                  ["Methodology", project.engineering.methodology],
+                ] as const
+              ).map(([term, text]) => (
+                <div key={term}>
+                  <dt className="font-semibold text-primary">{term}</dt>
+                  <dd className="text-primary opacity-80">{text}</dd>
+                </div>
+              ))}
+            </dl>
           </div>
         ) : null}
 

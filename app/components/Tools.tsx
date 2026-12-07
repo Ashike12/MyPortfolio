@@ -15,14 +15,24 @@ export default function Tools() {
                                 <h3 className="font-bold px-4 text-center text-primary">{tool.name}</h3>
                                 <div className='border-[1px] border-primary my-2 shadow-[0_0_6px_var(--color-secondary-border)'></div>
                                 <div className="flex flex-row gap-3 justify-center">
-                                    {tool.icons.map((Icon, index) => (
-                                        <Image
-                                            key={index}
-                                            className="w-7"
-                                            src={Icon as string}
-                                            alt={tool.name}
-                                        />
-                                    ))}
+                                    {tool.icons.map((Icon, index) =>
+                                        typeof Icon === "function" ? (
+                                            // react-icons component: inherits text color so it works in both themes
+                                            <Icon
+                                                key={index}
+                                                role="img"
+                                                aria-label={tool.name}
+                                                className="text-3xl text-primary"
+                                            />
+                                        ) : (
+                                            <Image
+                                                key={index}
+                                                className="w-7"
+                                                src={Icon as string}
+                                                alt={tool.name}
+                                            />
+                                        )
+                                    )}
                                 </div>
                             </div>
                         </AnimatedMuiCard>

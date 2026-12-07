@@ -14,32 +14,6 @@ import FireBaseIcon from './../../public/assets/icons/firebase.svg';
 import WebSocketIcon from './../../public/assets/icons/websocket.svg';
 import RedisIcon from './../../public/assets/icons/redis.svg';
 import RabbitIcon from './../../public/assets/icons/rabbitmq.svg';
-import AngularIcon from './../../public/assets/icons/angular.svg';
-import ReactIcon from './../../public/assets/icons/react.svg';
-import DotNetIcon from './../../public/assets/icons/dotnet.svg';
-import JavaScriptIcon from './../../public/assets/icons/javascript.svg';
-import HtmlIcon from './../../public/assets/icons/html.svg';
-import CssIcon from './../../public/assets/icons/css.svg';
-import SassIcon from './../../public/assets/icons/sass.svg';
-import NodeIcon from './../../public/assets/icons/node.svg';
-import CIcon from './../../public/assets/icons/c.svg';
-import CPlusIcon from './../../public/assets/icons/c++.svg';
-import CSharpIcon from './../../public/assets/icons/c-sharp.svg';
-import JavaIcon from './../../public/assets/icons/java.svg';
-import CypressIcon from './../../public/assets/icons/cypress.svg';
-import PowerShellIcon from './../../public/assets/icons/powershell.png';
-import BatchIcon from './../../public/assets/icons/batch.png';
-import SeleniumIcon from './../../public/assets/icons/selenium.svg';
-import PhpIcon from './../../public/assets/icons/php.svg';
-import WordpressIcon from './../../public/assets/icons/wordpress.svg';
-import DataStructureIcon from './../../public/assets/icons/data-structure.png';
-import AlgoIcon from './../../public/assets/icons/algo.svg';
-import SystemDesignIcon from './../../public/assets/icons/system-design.png';
-import WebHostingIcon from './../../public/assets/icons/server.svg';
-import AIIcon from './../../public/assets/icons/ai-ml.svg';
-import MLIcon from './../../public/assets/icons/ml.svg';
-import DeepLIcon from './../../public/assets/icons/deepl.svg';
-import RestApiIcon from './../../public/assets/icons/swagger.svg';
 import JuniorIcon from './../../public/assets/icons/baby.svg';
 import FamilyIcon from './../../public/assets/icons/family.svg';
 import SoftwareEngIcon from './../../public/assets/icons/software-engineer.svg';
@@ -49,12 +23,7 @@ import ghBoardIcon from './../../public/assets/icons/ghBoard.png';
 import azBoardIcon from './../../public/assets/icons/azBoard.png';
 import RuetIcon from './../../public/assets/icons/ruet.jpg';
 import RUMCIcon from './../../public/assets/icons/rumc.jpg';
-import {
-    SiMongodb,
-    SiAmazondynamodb,
-    SiMysql,
-    SiOracle,
-} from "react-icons/si";
+import { SiClaude, SiOpenai } from "react-icons/si";
 import {
     FaHeadset,
     FaChartLine,
@@ -71,13 +40,18 @@ import {
 export const PROFILE_INFO = {
     ProfileInfo: {
         Name: 'Ashikur Rahman Nabir',
-        CurrentCompanyName: 'Selise Digital Platform (SELISE)',
+        CurrentCompanyName: 'SELISE Digital Platforms',
         Designation: 'Senior Software Engineer',
-        Headline: 'Senior software engineer building enterprise web products with React, Angular, .NET, and Node.',
+        Headline: 'Senior Software Engineer | AI-Orchestrated Engineering | .NET & Angular',
+        MetaDescription:
+            'Senior Software Engineer with 7+ years of experience building enterprise applications with .NET, Angular and React, using AI-orchestrated development with human-led testing and root cause analysis.',
+        AvailabilityBadge: 'Open to senior full-stack and backend-heavy roles',
         Intro:
-            'I focus on products design and security where the UI must feel fast, clear, and trustworthy for the people using it every day. and make everything secure using RBAC and other security measures. I have a strong foundation in data structures and algorithms, which helps me write efficient code and solve complex problems. I have experience with C/C++, C#, Java, and JavaScript, and I enjoy learning new technologies and applying them to real-world projects.',
-        SkillSet1: 'Dotnet | C# | NestJS | Angular | React | MongoDB | C++',
-        SkillSet2: 'JavaScript | TypeScript | Git | Cypress | E2E',
+            'Senior Software Engineer with 7+ years of experience building enterprise applications using .NET, Angular, React, and modern backend technologies. I combine traditional software engineering principles with AI-orchestrated development workflows, context engineering, and structured AI harnesses to improve implementation efficiency while maintaining architectural integrity and software quality.',
+        IntroApproach:
+            'My approach focuses on understanding business requirements, designing implementation strategies, providing structured context to AI agents, and keeping human ownership of testing, debugging, and technical decisions.',
+        SkillSet1: 'C# | .NET Core | Angular | React | NestJS | MongoDB',
+        SkillSet2: 'TypeScript | JavaScript | Redis | RabbitMQ | Docker | Kubernetes',
         Phone: '+880 1683800976',
         Email: 'ashikur.rahmannabir@gmail.com',
         Address: 'Dori para road, Mahona, Word no - 3, Rupganj, Narayanganj',
@@ -86,31 +60,33 @@ export const PROFILE_INFO = {
         BasicDescriptionTitle: 'Why I am a strong hire',
         QuickStats: [
             {
-                value: '6+ yrs',
+                value: '7+ yrs',
                 label: 'Production experience',
-                note: 'Enterprise systems, internal tools, and cross-team delivery.',
+                note: 'Enterprise systems, insurance and CRM platforms, and cross-team delivery.',
             },
             {
                 value: 'Full-stack',
                 label: 'Delivery range',
-                note: 'Frontend architecture, API integration, and release support.',
+                note: 'Frontend architecture, backend development, API integration, and release support.',
             },
             {
-                value: 'Mentor',
-                label: 'Team impact',
-                note: 'Helping juniors, raising code quality, and keeping work moving.',
+                value: 'Agentic',
+                label: 'Development workflow',
+                note: 'AI agents orchestrated inside a human-owned plan, review, and test cycle.',
             },
         ],
         FocusAreas: [
-            'Enterprise UIs',
+            'Enterprise applications',
+            'AI-orchestrated development',
+            'Context engineering',
             'Workflow systems',
             'API integration',
-            'Team leadership',
+            'Technical leadership',
         ],
         DescriptionList: [
             'Enterprise software delivery across insurance, CRM, and workflow products.',
-            'Strong front-end and backend ownership with practical backend and automation knowledge.',
-            'A mentoring mindset focused on clarity, empathy, and reliable execution.',
+            'Full-stack ownership: requirement analysis, implementation planning, backend and frontend delivery, and maintenance.',
+            'Human-led validation: I test AI-assisted work, trace defects to their root cause, and give agents precise corrections.',
         ],
     },
     ProjectData: [
@@ -131,6 +107,15 @@ export const PROFILE_INFO = {
                 'Role-based workflows for address updates, KVG changes, and family data updates.',
                 'Undo/redo and drawer controls to make the support flow smoother and safer to use.',
             ],
+            // DRAFT for owner review: wording of the methodology line describes the current AI-assisted workflow.
+            engineering: {
+                challenge:
+                    'Support agents handle multi-step insurance changes (address, KVG, family data) where each role may only do certain things.',
+                decision:
+                    'Role-aware, step-by-step workflows with undo/redo and drawer controls, so a complex change stays in one guided interface.',
+                methodology:
+                    'Requirements are analysed and planned first. AI-assisted implementation is then validated through my own testing and root cause analysis.',
+            },
             skills: ['React.js', 'Tailwind CSS', 'State Management', 'API Integration', 'Insurance'],
         },
         {
@@ -150,6 +135,15 @@ export const PROFILE_INFO = {
                 'Supported pension recommendations, consultation booking, payment flows, and Teams-based meetings.',
                 'Contributed to architecture, feature prioritization, and cross-team coordination as project lead.',
             ],
+            // DRAFT for owner review: built only from facts already in this project's description.
+            engineering: {
+                challenge:
+                    'Connect customers, advisors, and partners across web and mobile, with secure consultation and payment flows.',
+                decision:
+                    'Three connected portals (customer, advisor, partner) on Angular, .NET Core, MongoDB, and RabbitMQ, with RBAC across them.',
+                methodology:
+                    'As project lead: architecture input, feature prioritization, and cross-team coordination.',
+            },
             skills: ['Angular 13', '.NET Core', 'MongoDB', 'React Native', 'RabbitMQ', 'RBAC'],
         },
         {
@@ -223,6 +217,15 @@ export const PROFILE_INFO = {
                 'Built a configurable flow engine and reusable page structure in .NET Core and AngularJS.',
                 'Created dynamic PDF generation for submitted forms and compliance documents.',
             ],
+            // DRAFT for owner review: built only from facts already in this project's description.
+            engineering: {
+                challenge:
+                    'New insurance application flows (KYC and others, 30+ pages) had to be added without a code change each time.',
+                decision:
+                    'A configurable flow engine with a reusable page structure on .NET Core and AngularJS, plus dynamic PDF generation for submitted forms.',
+                methodology:
+                    'Configuration-first design: new flows are defined in configuration, not rebuilt in code.',
+            },
             skills: ['AngularJS', 'Workflow Management', 'MongoDB', 'PDF Creator', 'Frontend Development'],
         },
         {
@@ -373,38 +376,63 @@ export const PROFILE_INFO = {
             title: 'Selise Digital Platform - Senior Software Engineer',
             duration: 'Apr 2024 - Present',
             icon: SeniorIcon,
-            summary: 'Promoted for consistent delivery, code quality, and stronger ownership of planning and mentoring.',
+            summary:
+                'Promoted for consistent delivery, code quality, and stronger ownership of planning and mentoring. Now building enterprise applications with AI-orchestrated workflows while keeping architecture, testing, and technical decisions in my own hands.',
             highlights: [
-                'Review and support junior teammates while keeping work moving.',
-                'Contribute to planning, estimation, and best-practice delivery.',
-                'Work with international clients on product-focused engineering tasks.',
+                'Own enterprise application design and development across .NET, Angular, and React, from technical requirement analysis to implementation planning.',
+                'Run AI-orchestrated development workflows: AI agents implement planned, scoped tasks while I own architecture and technical decisions.',
+                'Prepare AI harnesses and project context (standards, architectural constraints, module dependencies) so AI-assisted output fits the existing system.',
+                'Lead testing and root cause analysis myself, then guide AI agents with precise corrections using screenshots, error messages, and implementation context.',
+                'Mentor and review junior teammates, and contribute to planning, estimation, and best-practice delivery.',
+                'Work with international clients on complex business requirements across insurance, CRM, and workflow products.',
             ],
         },
     ],
-    KnowledgeData: [
-        { id: 'DataStructureAlgo', name: 'Data Structure/Algorithm', icons: [DataStructureIcon, AlgoIcon], value: 80, isIconImage: true, gradientClass: 'bg-gradient-primary' },
-        { id: 'CC++', name: 'C/C++', icons: [CIcon, CPlusIcon], value: 90, isIconImage: true, gradientClass: 'bg-gradient-primary' },
-        { id: 'CJava', name: 'C#/Java', icons: [CSharpIcon, JavaIcon], value: 95, isIconImage: true, gradientClass: 'bg-gradient-primary' },
-        { id: 'ShellBatch', name: 'Shell/Batch scripting', icons: [PowerShellIcon, BatchIcon], value: 70, isIconImage: true, gradientClass: 'bg-gradient-primary' },
-        { id: 'PhpWordpress', name: 'PHP/WordPress', icons: [PhpIcon, WordpressIcon], value: 50, isIconImage: true, gradientClass: 'bg-gradient-secondary' },
-        { id: 'SystemDesign', name: 'System Design', icons: [SystemDesignIcon], value: 70, isIconImage: true, gradientClass: 'bg-gradient-secondary' },
-        { id: 'WebHosting', name: 'Web Hosting', icons: [WebHostingIcon], value: 40, isIconImage: true, gradientClass: 'bg-gradient-secondary' },
-        { id: 'AIMLDeepL', name: 'AI/ML/DeepL', icons: [AIIcon, MLIcon, DeepLIcon], value: 55, isIconImage: true, gradientClass: 'bg-gradient-primary' },
-    ],
-    SkillData: [
-        { id: 'Dot Net', name: '.Net', icons: [DotNetIcon], value: 99, isIconImage: true, gradientClass: 'bg-gradient-be' },
-        { id: 'Angular', name: 'Angular', icons: [AngularIcon], value: 99, isIconImage: true, gradientClass: 'bg-gradient-fe' },
-        { id: 'React', name: 'React', icons: [ReactIcon], value: 99, isIconImage: true, gradientClass: 'bg-gradient-fe' },
-        { id: 'Javascript', name: 'JavaScript', icons: [JavaScriptIcon], value: 95, isIconImage: true, gradientClass: 'bg-gradient-fe' },
-        { id: 'HTML/CSS/SASS', name: 'HTML/CSS/SASS', icons: [HtmlIcon, CssIcon, SassIcon], value: 97, isIconImage: true, gradientClass: 'bg-gradient-fe' },
-        { id: 'Node', name: 'Node', icons: [NodeIcon], value: 92, isIconImage: true, gradientClass: 'bg-gradient-be' },
-        { id: 'Restapi', name: 'Rest-Api', icons: [RestApiIcon], value: 95, isIconImage: true, gradientClass: 'bg-gradient-be' },
-        { id: 'Automation', name: 'Automation (E2E, Unit)', icons: [CypressIcon, SeleniumIcon], value: 70, isIconImage: true, gradientClass: 'bg-gradient-qa' },
-        { id: 'NoSql', name: 'NoSql (MongoDB, DynamoDB)', icons: [SiMongodb, SiAmazondynamodb], value: 95, isIconImage: false, gradientClass: 'bg-gradient-db' },
-        { id: 'Sql', name: 'Sql (MySQL, Oracle)', icons: [SiMysql, SiOracle], value: 60, isIconImage: false, gradientClass: 'bg-gradient-db' },
+    SkillCategories: [
+        {
+            id: 'ai',
+            title: 'AI Engineering & Development',
+            items: [
+                'AI Harness Engineering',
+                'Context Engineering',
+                'Agentic Software Development',
+                'AI Agent Orchestration',
+                'AI-Assisted Debugging',
+                'Multimodal AI Interaction',
+                'AI-Assisted Quality Assurance',
+            ],
+        },
+        {
+            id: 'backend',
+            title: 'Backend Engineering',
+            items: ['C#', '.NET Core', 'ASP.NET Core', 'Node.js', 'NestJS', 'REST APIs', 'Microservices'],
+        },
+        {
+            id: 'frontend',
+            title: 'Frontend Engineering',
+            items: ['Angular', 'React', 'TypeScript', 'JavaScript', 'Next.js', 'Tailwind CSS'],
+        },
+        {
+            id: 'architecture',
+            title: 'Architecture & Engineering',
+            items: [
+                'System Design',
+                'SOLID Principles',
+                'Design Patterns',
+                'Clean Architecture',
+                'Root Cause Analysis',
+                'Technical Planning',
+            ],
+        },
+        {
+            id: 'infrastructure',
+            title: 'Infrastructure & Data',
+            items: ['MongoDB', 'SQL', 'Redis', 'RabbitMQ', 'Docker', 'Kubernetes'],
+        },
     ],
     Tools: [
         { id: 'vsstudio', name: 'VS Studio', icons: [vsIcon, vsCodeIcon] },
+        { id: 'ai-agents', name: 'Claude, Codex', icons: [SiClaude, SiOpenai] },
         { id: 'postmaninsomnia', name: 'Postman, Insomnia', icons: [postmanIcon, insomniaIcon] },
         { id: 'dockerkub', name: 'Docker, Kubernetes', icons: [dockerIcon, kuberIcon] },
         { id: 'source-control', name: 'Source control', icons: [gitIcon, sourceTreeIcon, gitKrakenIcon, bitbucketIcon] },

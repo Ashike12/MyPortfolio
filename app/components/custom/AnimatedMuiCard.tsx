@@ -12,6 +12,8 @@ type AnimatedMuiCardProps = {
   endX?: number;
   endY?: number;
   duration?: number;
+  /** Stretch to the grid cell so cards in one row share a height. */
+  fullHeight?: boolean;
 };
 
 export default function AnimatedMuiCard({
@@ -22,6 +24,7 @@ export default function AnimatedMuiCard({
   endX = 0,
   endY = 0,
   duration = 1,
+  fullHeight = false,
 }: AnimatedMuiCardProps) {
   return (
     <motion.div
@@ -30,11 +33,12 @@ export default function AnimatedMuiCard({
       viewport={{ once: true }}
       transition={{ duration: duration, ease: "easeOut" }}
       whileHover={{ scale: hoverScale }}
-      className="inline-block w-full"
+      className={fullHeight ? "block h-full w-full" : "inline-block w-full"}
     >
       <Card
         elevation={6}
         sx={{
+          height: fullHeight ? "100%" : undefined,
           borderRadius: 3,
           transition: "box-shadow 0.3s ease",
           "&:hover": {
